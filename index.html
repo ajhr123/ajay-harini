@@ -353,7 +353,7 @@ function drawCovers(){
   const loose=items.filter(m=>!m.folder);
   const COV={'30th birthday':'gift-thaagam.jpg','After marriage':'after-marriage-03.jpg','Haldi':'haldi-02.jpg','Engagement':'engagement-01.jpg','Before marriage':'journey-18.jpg','Bride to be':'bride-to-be-01.jpg','Hindu wedding':'wedding-04.jpg','Buddhist wedding':'buddhist-wedding-05.jpg','Pre-wedding':'vizag-01.jpg'};
   const chs=CH.map(c=>({c,its:items.filter(m=>m.chapter===c)})).filter(x=>x.its.length||x.c==='Little ones');
-  $('covers').innerHTML=`<button type="button" class="cover all" data-c="All" aria-pressed="${chapter==='All'}"><span><b>All memories</b><small>${items.length} photos</small></span></button>`+
+  $('covers').innerHTML=`<button type="button" class="cover all" data-c="All" aria-pressed="${chapter==='All'}"><span><b>All memories</b><small>${items.filter(m=>m.chapter!=='30th birthday').length} memories</small></span></button>`+
    chs.map(({c,its})=>{const cv=its.find(m=>m.file===COV[c])||its.find(m=>!m.folder&&m.type!=='video')||its[0];
     return `<button type="button" class="cover" data-c="${esc(c)}" aria-pressed="${chapter===c}">${cv?img(cv):''}<span><small>${its.length?its.length+' photos':'Coming soon'}</small><b>${esc(c)}</b></span></button>`}).join('');
 }
@@ -362,9 +362,10 @@ window.pick=(c,stay)=>{chapter=c;folder=null;drawCovers();render();if(!stay)$('m
 
 function render(){
   const loose=items.filter(m=>!m.folder);
-  view=folder?items.filter(m=>m.folder===folder):loose.filter(m=>chapter==='All'||m.chapter===chapter);
+  const SOLO=['30th birthday'];const inAll=m=>!SOLO.includes(m.chapter);
+  view=folder?items.filter(m=>m.folder===folder):loose.filter(m=>chapter==='All'?inAll(m):m.chapter===chapter);
   if(['Before marriage','Engagement','Haldi','After marriage','30th birthday'].includes(chapter)&&!folder)view=view.slice().sort((a,b)=>(a.seq||0)-(b.seq||0));
-  const fl=folder?[]:[...new Set(items.filter(m=>m.folder&&(chapter==='All'||m.chapter===chapter)).map(m=>m.folder))];
+  const fl=folder?[]:[...new Set(items.filter(m=>m.folder&&(chapter==='All'?!['30th birthday'].includes(m.chapter):m.chapter===chapter)).map(m=>m.folder))];
   const tiles=fl.map(f=>{const its=items.filter(m=>m.folder===f),c=its.find(m=>m.type!=='video')||its[0];
     return `<figure class="card fold" data-f="${esc(f)}" tabindex="0" role="button" aria-label="Open album ${esc(f)}"><div class="stack"><div>${img(c)}</div></div><figcaption>${esc(f)}</figcaption><div class="meta">Album · ${its.length} photos · open</div></figure>`}).join('');
   $('gTitle').textContent=folder||(chapter==='All'?'All memories':chapter);
