@@ -280,7 +280,7 @@ let fi=0;$('reel').innerHTML=STORY.map(([t,h,p,f])=>{
 /* chapters */
 function drawCovers(){
   const loose=items.filter(m=>!m.folder);
-  const COV={'Haldi':'haldi-02.jpg','Engagement':'engagement-01.jpg','Before marriage':'journey-18.jpg','Bride to be':'bride-to-be-01.jpg','Hindu wedding':'wedding-04.jpg','Buddhist wedding':'buddhist-wedding-04.jpg','Pre-wedding':'vizag-01.jpg'};
+  const COV={'Haldi':'haldi-02.jpg','Engagement':'engagement-01.jpg','Before marriage':'journey-18.jpg','Bride to be':'bride-to-be-01.jpg','Hindu wedding':'wedding-04.jpg','Buddhist wedding':'buddhist-wedding-05.jpg','Pre-wedding':'vizag-01.jpg'};
   const chs=CH.map(c=>({c,its:items.filter(m=>m.chapter===c)})).filter(x=>x.its.length||x.c==='Little ones');
   $('covers').innerHTML=`<button type="button" class="cover all" data-c="All" aria-pressed="${chapter==='All'}"><span><b>All memories</b><small>${items.length} photos</small></span></button>`+
    chs.map(({c,its})=>{const cv=its.find(m=>m.file===COV[c])||its.find(m=>!m.folder&&m.type!=='video')||its[0];
