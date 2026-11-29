@@ -364,6 +364,85 @@
    "chapter": "Buddhist wedding",
    "w": 1512,
    "h": 2016
+  },
+  {
+   "file": "bride-to-be-01.jpg",
+   "type": "image",
+   "caption": "The way you laugh when you look at me. I'd do anything to keep that smile on your face",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "file": "bride-to-be-02.jpg",
+   "type": "image",
+   "caption": "Bride to be and groom to be. We were counting the days to forever",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "file": "bride-to-be-03.jpg",
+   "type": "image",
+   "caption": "My arm around my bride-to-be, and a whole lifetime about to begin",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "file": "bride-to-be-04.jpg",
+   "type": "image",
+   "caption": "Blowing out the candles together, wishing for the same thing: us",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "file": "bride-to-be-05.jpg",
+   "type": "image",
+   "caption": "Surrounded by the people who cheered loudest for our love",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "file": "bride-to-be-proposal.mp4",
+   "type": "video",
+   "poster": "bride-to-be-proposal.jpg",
+   "caption": "Down on one knee, all over again. Will you be mine forever?",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 464,
+   "h": 832
+  },
+  {
+   "file": "bride-to-be-cake.mp4",
+   "type": "video",
+   "poster": "bride-to-be-cake.jpg",
+   "caption": "Cake, sunglasses and the happiest bride-to-be I've ever seen",
+   "date": "",
+   "sort": "2026-08-10",
+   "place": "Bride to be party",
+   "chapter": "Bride to be",
+   "w": 576,
+   "h": 1024
   }
  ]
 }

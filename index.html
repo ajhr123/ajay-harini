@@ -243,7 +243,7 @@ dialog#lb::backdrop{background:#0b0f0c}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CH=['Hindu wedding','Buddhist wedding','Pre-wedding','Us','Family','Celebrations','Travel','Little ones'];
+const CH=['Hindu wedding','Buddhist wedding','Bride to be','Pre-wedding','Us','Family','Celebrations','Travel','Little ones'];
 const BDAY=new Date('2026-11-30T00:00:00+05:30'); // midnight in India
 let items=[],chapter='All',folder=null,view=[],cur=0;
 const full=f=>'media/'+encodeURIComponent(f), thumb=f=>'media/thumb/'+encodeURIComponent(f);
@@ -280,7 +280,7 @@ let fi=0;$('reel').innerHTML=STORY.map(([t,h,p,f])=>{
 /* chapters */
 function drawCovers(){
   const loose=items.filter(m=>!m.folder);
-  const COV={'Hindu wedding':'wedding-04.jpg','Buddhist wedding':'buddhist-wedding-04.jpg','Pre-wedding':'vizag-01.jpg'};
+  const COV={'Bride to be':'bride-to-be-01.jpg','Hindu wedding':'wedding-04.jpg','Buddhist wedding':'buddhist-wedding-04.jpg','Pre-wedding':'vizag-01.jpg'};
   const chs=CH.map(c=>({c,its:items.filter(m=>m.chapter===c)})).filter(x=>x.its.length||x.c==='Little ones');
   $('covers').innerHTML=`<button type="button" class="cover all" data-c="All" aria-pressed="${chapter==='All'}"><span><b>All memories</b><small>${items.length} photos</small></span></button>`+
    chs.map(({c,its})=>{const cv=its.find(m=>m.file===COV[c])||its.find(m=>!m.folder&&m.type!=='video')||its[0];
@@ -296,9 +296,9 @@ function render(){
   const tiles=fl.map(f=>{const its=items.filter(m=>m.folder===f),c=its.find(m=>m.type!=='video')||its[0];
     return `<figure class="card fold" data-f="${esc(f)}" tabindex="0" role="button" aria-label="Open album ${esc(f)}"><div class="stack"><div>${img(c)}</div></div><figcaption>${esc(f)}</figcaption><div class="meta">Album · ${its.length} photos · open</div></figure>`}).join('');
   $('gTitle').textContent=folder||(chapter==='All'?'All memories':chapter);
-  $('gCount').textContent=(view.length+items.filter(m=>fl.includes(m.folder)).length)+' photos';
+  $('gCount').textContent=(view.length+items.filter(m=>fl.includes(m.folder)).length)+' memories';
   $('back').hidden=!folder;
-  $('grid').innerHTML=tiles+view.map((m,i)=>`<figure class="card">${m.type==='video'?`<video src="${full(m.file)}" controls preload="metadata" playsinline></video>`:img(m,` data-i="${i}"`)}
+  $('grid').innerHTML=tiles+view.map((m,i)=>`<figure class="card">${m.type==='video'?`<video src="${full(m.file)}"${m.poster?` poster="${thumb(m.poster)}"`:''} controls preload="metadata" playsinline></video>`:img(m,` data-i="${i}"`)}
     ${m.caption?`<figcaption>${esc(m.caption)}</figcaption>`:''}<div class="meta">${esc([fmt(m.date),m.place].filter(Boolean).join(' · '))}</div></figure>`).join('');
   $('status').textContent=(view.length||fl.length)?'':(chapter==='All'?'Our first memories are coming soon.':'Nothing in '+chapter+' yet. This chapter is still being written.');
 }
