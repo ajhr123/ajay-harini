@@ -167,9 +167,50 @@ dialog#lb::backdrop{background:#0b0f0c}
   .count b{font-size:44px}
   .hero .kick{letter-spacing:.2em;font-size:11px}
 }
+
+/* ---- graphics layer ---- */
+#intro{position:fixed;inset:0;z-index:50;background:var(--forest);display:grid;place-items:center;transition:opacity .9s ease,visibility .9s}
+#intro.done{opacity:0;visibility:hidden}
+#intro svg{width:min(240px,56vw)}
+#intro .ring{fill:none;stroke:var(--gold2);stroke-width:1.2;stroke-dasharray:760;stroke-dashoffset:760;animation:draw 1.6s ease forwards}
+#intro .ring2{fill:none;stroke:var(--gold);stroke-width:.6;stroke-dasharray:3 7;opacity:0;animation:fadein .8s .9s forwards}
+#intro text{font:400 64px "Pinyon Script",cursive;fill:var(--gold2);opacity:0;animation:fadein 1s .7s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fadein{to{opacity:1}}
+.orn{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 auto;max-width:520px;color:var(--gold)}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+.orn::after{background:linear-gradient(270deg,transparent,currentColor)}
+.orn svg{width:64px;height:32px;flex:none}
+.sep{padding:34px 0;background:inherit}
+.numbers{background:var(--forest);color:#efe7d6;position:relative;overflow:hidden}
+.numbers .wrap{position:relative;z-index:1}
+.numgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:10px}
+.num{text-align:center;padding:26px 10px;border:1px solid #e3c27d33;border-radius:3px;background:linear-gradient(160deg,#ffffff08,#ffffff00)}
+.num b{display:block;font:400 clamp(44px,6vw,72px)/1 "Cormorant Garamond",serif;font-variant-numeric:lining-nums tabular-nums}
+.num small{display:block;margin-top:10px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage)}
+.flight{margin-top:46px;position:relative}
+.flight svg{width:100%;height:auto;display:block}
+.flight .arc{fill:none;stroke:var(--gold2);stroke-width:1.6;stroke-dasharray:4 7}
+.flight .city{font:400 13px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;fill:#cfc8b6}
+.flight .cname{font:italic 400 28px "Cormorant Garamond",serif;fill:#fff}
+.flight .pulse{fill:none;stroke:var(--gold2);animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{from{transform:scale(.4);opacity:1}to{transform:scale(2.4);opacity:0}}
+.mandala{position:absolute;pointer-events:none;opacity:.10;color:var(--gold2);animation:spin 120s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bday .mandala{width:620px;right:-200px;top:-160px;opacity:.09}
+.numbers .mandala{width:520px;left:-220px;bottom:-240px;opacity:.06}
+.corner{position:absolute;width:46px;height:46px;color:var(--gold);opacity:.8;pointer-events:none}
+.paper-c{position:relative}
+.card:not(.fold)::before{content:"";position:absolute;inset:4px;border:1px solid #b98d3e00;transition:border-color .4s;pointer-events:none}
+.card:not(.fold):hover::before{border-color:#b98d3e66}
+.card{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+@media(hover:hover){.card:not(.fold):hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 30px 50px -30px #3a33209c}}
+.hero .in::before{content:"";display:block;width:90px;height:44px;margin:0 auto 14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 44'%3E%3Cg fill='none' stroke='%23e3c27d' stroke-width='1.2'%3E%3Cpath d='M45 4c-6 10-6 20 0 30 6-10 6-20 0-30z'/%3E%3Cpath d='M45 34c-10-2-18-9-22-18 10 0 18 6 22 18zM45 34c10-2 18-9 22-18-10 0-18 6-22 18z'/%3E%3Cpath d='M2 38h30M58 38h30'/%3E%3Ccircle cx='45' cy='40' r='2' fill='%23e3c27d'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+@media(max-width:760px){.numgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.flight .cname{font-size:54px}.flight .city{font-size:30px}.flight svg{overflow:visible}}
+@media(prefers-reduced-motion:reduce){.mandala,#intro *,.flight .pulse{animation:none!important}#intro .ring{stroke-dashoffset:0}#intro text,#intro .ring2{opacity:1}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true"><svg viewBox="0 0 240 240"><circle class="ring" cx="120" cy="120" r="110"/><circle class="ring2" cx="120" cy="120" r="100"/><text x="120" y="140" text-anchor="middle">A &amp; H</text></svg></div>
 <nav id="nav"><div class="wrap"><a class="mono" href="#top">A &amp; H</a><a class="l" href="#birthday">Birthday</a><a class="l" href="#story">Our story</a><a class="l" href="#memories">Memories</a><a class="l" href="#little-ones">Little ones</a></div></nav>
 
 <header class="hero" id="top">
@@ -183,7 +224,7 @@ dialog#lb::backdrop{background:#0b0f0c}
   </div>
 </header>
 
-<section class="band bday" id="birthday"><div class="wrap">
+<section class="band bday" id="birthday"><svg class="mandala" viewBox="-100 -100 200 200" aria-hidden="true"><use href="#mandalaG"/></svg><div class="wrap">
   <div class="rv">
     <div class="kick">30 November 2026 · India time</div>
     <h2 id="bdTitle"><span class="script">Happy 30th</span>birthday, Harini</h2>
@@ -198,8 +239,28 @@ dialog#lb::backdrop{background:#0b0f0c}
   </div>
 </div></section>
 
+<section class="band numbers" id="numbers"><svg class="mandala" viewBox="-100 -100 200 200" aria-hidden="true"><use href="#mandalaG"/></svg><div class="wrap">
+  <div class="head rv" style="margin-bottom:40px"><div class="kick">Our love, in numbers</div><h2 style="color:#fff">Every mile was worth it</h2></div>
+  <div class="numgrid rv">
+    <div class="num"><b data-count="years">0</b><small>Years together</small></div>
+    <div class="num"><b data-count="days">0</b><small>Days of us</small></div>
+    <div class="num"><b data-to="9256">0</b><small>Km apart, still close</small></div>
+    <div class="num"><b data-to="2">0</b><small>Weddings, one love</small></div>
+  </div>
+  <div class="flight rv" aria-label="Flight path between Melbourne and Hyderabad">
+    <svg viewBox="0 0 1000 300" role="img"><title>Melbourne to Hyderabad</title>
+      <path id="route" class="arc" d="M120 230 Q500 -40 880 230"/>
+      <circle cx="120" cy="230" r="6" fill="#e3c27d"/><circle class="pulse" cx="120" cy="230" r="10" stroke-width="1.5"/>
+      <circle cx="880" cy="230" r="6" fill="#e3c27d"/><circle class="pulse" cx="880" cy="230" r="10" stroke-width="1.5" style="animation-delay:1.2s"/>
+      <text class="cname" x="120" y="275" text-anchor="middle">Melbourne</text><text class="city" x="120" y="205" text-anchor="middle">Ajay</text>
+      <text class="cname" x="880" y="275" text-anchor="middle">Hyderabad</text><text class="city" x="880" y="205" text-anchor="middle">Harini</text>
+      <g id="plane"><path d="M-14 0 L10 -3 L16 0 L10 3 Z M-2 -1 L-8 -12 L-4 -12 L6 -1 Z M-2 1 L-8 12 L-4 12 L6 1 Z M-12 -1 L-16 -6 L-13 -6 L-8 -1 Z M-12 1 L-16 6 L-13 6 L-8 1 Z" fill="#fff"/></g>
+      <path d="M500 96 c-6-8-18-6-18 4 0 9 18 18 18 18s18-9 18-18c0-10-12-12-18-4z" fill="#c4472d" opacity=".9"/>
+    </svg>
+  </div>
+</div></section>
 <section class="band story" id="story"><div class="wrap">
-  <div class="head rv"><div class="kick">Chapter by chapter</div><h2>Our story so far</h2><p>From a friendship in 2019 to two weddings and a lifetime ahead.</p></div>
+  <div class="head rv"><div class="kick">Chapter by chapter</div><h2>Our story so far</h2><div class="orn" style="margin-top:18px" aria-hidden="true"><svg viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="1.1"><use href="#lotus"/></svg></div><p>From a friendship in 2019 to two weddings and a lifetime ahead.</p></div>
   <div class="reel" id="reel"></div>
 </div></section>
 
@@ -211,7 +272,7 @@ dialog#lb::backdrop{background:#0b0f0c}
 </div></section>
 
 <section class="band chapters" id="memories"><div class="wrap">
-  <div class="head rv"><div class="kick">The album</div><h2>Memories</h2><p>Choose a chapter, then tap any photo to see it full screen.</p></div>
+  <div class="head rv"><div class="kick">The album</div><h2>Memories</h2><div class="orn" style="margin-top:18px" aria-hidden="true"><svg viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="1.1"><use href="#lotus"/></svg></div><p>Choose a chapter, then tap any photo to see it full screen.</p></div>
   <div class="covers" id="covers" role="group" aria-label="Chapters"></div>
   <div class="ghead"><h3 id="gTitle">All memories</h3><span class="n" id="gCount"></span></div>
   <button type="button" class="back" id="back" hidden>← Back to chapter</button>
@@ -226,7 +287,7 @@ dialog#lb::backdrop{background:#0b0f0c}
   <button type="button" onclick="pick('Little ones')">Open the Little ones chapter</button>
 </div></section>
 
-<footer><span class="script">Ajay &amp; Harini</span><small>Made with love, for our family</small></footer>
+<footer><div class="orn" style="margin-bottom:18px" aria-hidden="true"><svg viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="1.1"><use href="#lotus"/></svg></div><span class="script">Ajay &amp; Harini</span><small>Made with love, for our family</small></footer>
 
 <dialog id="lb" aria-label="Photo viewer"><div class="in">
   <div id="lbMedia"></div>
@@ -234,6 +295,14 @@ dialog#lb::backdrop{background:#0b0f0c}
 </div></dialog>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="lotus"><path d="M32 2c-5 7-5 15 0 22 5-7 5-15 0-22z"/><path d="M32 24c-8-1-14-7-17-14 8 0 14 5 17 14zM32 24c8-1 14-7 17-14-8 0-14 5-17 14z"/><path d="M32 24c-11 2-20-2-26-8M32 24c11 2 20-2 26-8"/><circle cx="32" cy="29" r="1.6" fill="currentColor"/></g>
+  <g id="mandalaG" fill="none" stroke="currentColor" stroke-width=".8">
+    <circle r="96"/><circle r="88" stroke-dasharray="2 4"/><circle r="60"/><circle r="30"/><circle r="12"/>
+    <g id="mpet"><path d="M0-30C8-44 8-56 0-60C-8-56-8-44 0-30z"/><path d="M0-60C12-70 12-82 0-88C-12-82-12-70 0-60z"/><circle cy="-92" r="2.2"/></g>
+    <use href="#mpet" transform="rotate(30)"/><use href="#mpet" transform="rotate(60)"/><use href="#mpet" transform="rotate(90)"/><use href="#mpet" transform="rotate(120)"/><use href="#mpet" transform="rotate(150)"/><use href="#mpet" transform="rotate(180)"/><use href="#mpet" transform="rotate(210)"/><use href="#mpet" transform="rotate(240)"/><use href="#mpet" transform="rotate(270)"/><use href="#mpet" transform="rotate(300)"/><use href="#mpet" transform="rotate(330)"/>
+    <g id="mdot"><path d="M0-12L4-22L0-30L-4-22z"/></g>
+    <use href="#mdot" transform="rotate(45)"/><use href="#mdot" transform="rotate(90)"/><use href="#mdot" transform="rotate(135)"/><use href="#mdot" transform="rotate(180)"/><use href="#mdot" transform="rotate(225)"/><use href="#mdot" transform="rotate(270)"/><use href="#mdot" transform="rotate(315)"/>
+  </g>
   <radialGradient id="ctr"><stop offset="0" stop-color="#f3bd3c"/><stop offset=".5" stop-color="#f7dd8f"/><stop offset="1" stop-color="#fffaf0" stop-opacity="0"/></radialGradient>
   <linearGradient id="pet" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fbe3a0"/><stop offset=".5" stop-color="#fffaf2"/><stop offset="1" stop-color="#fff"/></linearGradient>
   <g id="flower"><g id="pt"><path d="M0 0C-6-14-22-28-12-46C-2-58 22-54 24-38C26-24 12-10 0 0Z" fill="url(#pet)" stroke="#e8c9a6" stroke-width=".8"/></g>
@@ -331,6 +400,24 @@ if(!reduce&&cv.getContext){const ctx=cv.getContext('2d');let W,H,P=[];
     ctx.save();ctx.translate(x,p.y);ctx.rotate(p.r);ctx.globalAlpha=.85;flower(p.s);ctx.restore()}requestAnimationFrame(loop)}
   requestAnimationFrame(loop)}
 
+
+/* intro */
+const intro=$('intro');const hideIntro=()=>intro.classList.add('done');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)hideIntro();else{addEventListener('load',()=>setTimeout(hideIntro,1500));setTimeout(hideIntro,3500)}
+intro.addEventListener('click',hideIntro);
+/* numbers */
+const T0=new Date('2020-12-25T00:00:00+05:30');
+const tgt={years:Math.floor((Date.now()-T0)/(365.25*864e5)),days:Math.floor((Date.now()-T0)/864e5)};
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;nio.unobserve(e.target);
+  const el=e.target,to=el.dataset.to?+el.dataset.to:tgt[el.dataset.count],t0=performance.now(),D=1800;
+  const step=t=>{const k=Math.min(1,(t-t0)/D),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('en-IN');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.4});
+document.querySelectorAll('.num b').forEach(b=>nio.observe(b));
+/* plane along route */
+const route=document.getElementById('route'),plane=document.getElementById('plane');
+if(route&&plane&&route.getTotalLength){const L=route.getTotalLength();let st=null;
+  const fly=t=>{if(st===null)st=t;const k=((t-st)/7000)%1,p=route.getPointAtLength(k*L),q=route.getPointAtLength(Math.min(L,k*L+1));
+    const a=Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI;plane.setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${a})`);requestAnimationFrame(fly)};
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(fly);else{const p=route.getPointAtLength(L/2);plane.setAttribute('transform',`translate(${p.x} ${p.y})`)}}
 /* data */
 fetch('memories.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   items=(d.memories||[]).filter(m=>m.file).sort((a,b)=>(b.sort||b.date||'').localeCompare(a.sort||a.date||''));
