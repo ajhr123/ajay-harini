@@ -743,6 +743,42 @@
    "place": "Our journey",
    "w": 1200,
    "h": 1600
+  },
+  {
+   "file": "engagement-01.jpg",
+   "type": "image",
+   "caption": "Standing beside you that day, I felt like the proudest man in the room",
+   "date": "",
+   "sort": "2026-08-05",
+   "seq": 1,
+   "chapter": "Engagement",
+   "place": "Our engagement",
+   "w": 899,
+   "h": 1599
+  },
+  {
+   "file": "engagement-02.jpg",
+   "type": "image",
+   "caption": "Our first cake together, and that laugh I fell in love with",
+   "date": "",
+   "sort": "2026-08-05",
+   "seq": 2,
+   "chapter": "Engagement",
+   "place": "Our engagement",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "file": "engagement-03.jpg",
+   "type": "image",
+   "caption": "Garlands, family, and the promise of forever",
+   "date": "",
+   "sort": "2026-08-05",
+   "seq": 3,
+   "chapter": "Engagement",
+   "place": "Our engagement",
+   "w": 960,
+   "h": 1280
   }
  ]
 }
