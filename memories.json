@@ -683,6 +683,66 @@
    "place": "Our journey",
    "w": 1200,
    "h": 1599
+  },
+  {
+   "file": "journey-21.jpg",
+   "type": "image",
+   "caption": "Your kiss, and suddenly every worry I had just disappeared",
+   "date": "",
+   "sort": "2020-21",
+   "seq": 21,
+   "chapter": "Before marriage",
+   "place": "Our journey",
+   "w": 1599,
+   "h": 1200
+  },
+  {
+   "file": "journey-22.jpg",
+   "type": "image",
+   "caption": "Wrapped up in you, surrounded by green. My happiest place",
+   "date": "",
+   "sort": "2020-22",
+   "seq": 22,
+   "chapter": "Before marriage",
+   "place": "Our journey",
+   "w": 713,
+   "h": 1599
+  },
+  {
+   "file": "journey-23.jpg",
+   "type": "image",
+   "caption": "Peace sign, big smiles, and nowhere else we'd rather be",
+   "date": "",
+   "sort": "2020-23",
+   "seq": 23,
+   "chapter": "Before marriage",
+   "place": "Our journey",
+   "w": 899,
+   "h": 1599
+  },
+  {
+   "file": "journey-24.jpg",
+   "type": "image",
+   "caption": "Eight little frames, one big love. Pink or black and white, we're always us",
+   "date": "",
+   "sort": "2020-24",
+   "seq": 24,
+   "chapter": "Before marriage",
+   "place": "Our journey",
+   "w": 899,
+   "h": 1599
+  },
+  {
+   "file": "journey-25.jpg",
+   "type": "image",
+   "caption": "Fairy lights, good food and your smile beside me",
+   "date": "",
+   "sort": "2020-25",
+   "seq": 25,
+   "chapter": "Before marriage",
+   "place": "Our journey",
+   "w": 1200,
+   "h": 1600
   }
  ]
 }
