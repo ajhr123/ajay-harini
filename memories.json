@@ -8,7 +8,9 @@
    "date": "",
    "sort": "2026-08-31z",
    "place": "Our first night as husband and wife",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "first-night-02.jpg",
@@ -17,7 +19,9 @@
    "date": "",
    "sort": "2026-08-31z",
    "place": "Our first night as husband and wife",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "post-wedding-01.jpg",
@@ -26,112 +30,144 @@
    "date": "",
    "sort": "2026-08-31",
    "place": "After the wedding, at Harini's home",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "wedding-01.jpg",
    "type": "image",
    "caption": "Even standing still beside you, my heart was running towards you",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-02.jpg",
    "type": "image",
    "caption": "I wasn't looking at the garden, Harini. I was looking at my whole future",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-03.jpg",
    "type": "image",
    "caption": "Every step I take from now on, I want to take with you",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-04.jpg",
    "type": "image",
    "caption": "Under your favourite flowers, holding my favourite hand",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-05.jpg",
    "type": "image",
    "caption": "Yesterday, today and every day after, I am always yours",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-06.jpg",
    "type": "image",
    "caption": "Standing there, all I was waiting for was you",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-07.jpg",
    "type": "image",
    "caption": "You smiled at me, and the whole world went quiet",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-08.jpg",
    "type": "image",
    "caption": "This hug was me saying: you're home now",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-09.jpg",
    "type": "image",
    "caption": "You make me laugh like nobody else ever could",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-10.jpg",
    "type": "image",
    "caption": "Even your tears were beautiful that day. I promise to give you only happy ones",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-11.jpg",
    "type": "image",
    "caption": "My favourite sound in the world is your laugh",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-12.jpg",
    "type": "image",
    "caption": "Everyone showered us with blessings, but my biggest blessing was sitting right next to me",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-13.jpg",
    "type": "image",
    "caption": "Wherever you are, that's where I belong",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-14.jpg",
    "type": "image",
    "caption": "Lying here with you, I knew I had everything I'd ever wanted",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "wedding-15.jpg",
    "type": "image",
    "caption": "No matter what life brings, I've got your back, always",
    "date": "2026-08-30",
-   "chapter": "Hindu wedding"
+   "chapter": "Hindu wedding",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "vizag-01.jpg",
@@ -139,7 +175,9 @@
    "caption": "With you beside me, my heart soars higher than these waves",
    "date": "2026-08",
    "chapter": "Pre-wedding",
-   "place": "Vizag"
+   "place": "Vizag",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "vizag-02.jpg",
@@ -147,7 +185,9 @@
    "caption": "Out of every wave in Vizag, you're the one that swept me off my feet",
    "date": "2026-08",
    "chapter": "Pre-wedding",
-   "place": "Vizag"
+   "place": "Vizag",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "vizag-03.jpg",
@@ -155,7 +195,9 @@
    "caption": "Running wild by the sea with my favourite person in the world",
    "date": "2026-08",
    "chapter": "Pre-wedding",
-   "place": "Vizag"
+   "place": "Vizag",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "vizag-04.jpg",
@@ -163,7 +205,9 @@
    "caption": "Holding your hands and looking up. The sky was never this beautiful before you",
    "date": "2026-08",
    "chapter": "Pre-wedding",
-   "place": "Vizag"
+   "place": "Vizag",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "vizag-05.jpg",
@@ -171,7 +215,9 @@
    "caption": "Lead me anywhere, Harini. I'll never let go of your hand",
    "date": "2026-08",
    "chapter": "Pre-wedding",
-   "place": "Vizag"
+   "place": "Vizag",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "vizag-06.jpg",
@@ -179,7 +225,9 @@
    "caption": "Every kiss on your forehead is a promise: I will always keep you safe",
    "date": "2026-08",
    "chapter": "Pre-wedding",
-   "place": "Vizag"
+   "place": "Vizag",
+   "w": 1920,
+   "h": 2400
   },
   {
    "file": "ceremony-01.jpg",
@@ -187,7 +235,9 @@
    "caption": "The moment I placed jeelakarra bellam on your head, I knew we were one forever",
    "date": "2026-08-30",
    "chapter": "Hindu wedding",
-   "folder": "More photos"
+   "folder": "More photos",
+   "w": 1320,
+   "h": 880
   },
   {
    "file": "ceremony-02.jpg",
@@ -195,7 +245,9 @@
    "caption": "That smile, that touch. This is the face I want to wake up to for the rest of my life",
    "date": "2026-08-30",
    "chapter": "Hindu wedding",
-   "folder": "More photos"
+   "folder": "More photos",
+   "w": 1320,
+   "h": 1979
   },
   {
    "file": "ceremony-03.jpg",
@@ -203,7 +255,9 @@
    "caption": "Surrounded by garlands, family and blessings, and still your smile shone brighter than everything",
    "date": "2026-08-30",
    "chapter": "Hindu wedding",
-   "folder": "More photos"
+   "folder": "More photos",
+   "w": 1320,
+   "h": 1980
   },
   {
    "file": "ceremony-04.jpg",
@@ -211,7 +265,9 @@
    "caption": "Walking towards me with that smile. My heart still skips a beat remembering it",
    "date": "2026-08-30",
    "chapter": "Hindu wedding",
-   "folder": "More photos"
+   "folder": "More photos",
+   "w": 1320,
+   "h": 1980
   },
   {
    "file": "vratam-01.jpg",
@@ -221,7 +277,9 @@
    "sort": "2026-08-31m",
    "place": "After the wedding",
    "chapter": "Hindu wedding",
-   "folder": "Satyanarayana Vratam"
+   "folder": "Satyanarayana Vratam",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "vratam-02.jpg",
@@ -231,7 +289,9 @@
    "sort": "2026-08-31m",
    "place": "After the wedding",
    "chapter": "Hindu wedding",
-   "folder": "Satyanarayana Vratam"
+   "folder": "Satyanarayana Vratam",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "vratam-03.jpg",
@@ -241,7 +301,9 @@
    "sort": "2026-08-31m",
    "place": "After the wedding",
    "chapter": "Hindu wedding",
-   "folder": "Satyanarayana Vratam"
+   "folder": "Satyanarayana Vratam",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "vratam-04.jpg",
@@ -251,7 +313,9 @@
    "sort": "2026-08-31m",
    "place": "After the wedding",
    "chapter": "Hindu wedding",
-   "folder": "Satyanarayana Vratam"
+   "folder": "Satyanarayana Vratam",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "vratam-05.jpg",
@@ -261,35 +325,45 @@
    "sort": "2026-08-31m",
    "place": "After the wedding",
    "chapter": "Hindu wedding",
-   "folder": "Satyanarayana Vratam"
+   "folder": "Satyanarayana Vratam",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "buddhist-wedding-01.jpg",
    "type": "image",
    "caption": "Two happy faces, one new beginning. Our Buddhist wedding day",
    "date": "2026-08-15",
-   "chapter": "Buddhist wedding"
+   "chapter": "Buddhist wedding",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "buddhist-wedding-02.jpg",
    "type": "image",
    "caption": "A kiss to seal every promise I made you that day",
    "date": "2026-08-15",
-   "chapter": "Buddhist wedding"
+   "chapter": "Buddhist wedding",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "buddhist-wedding-03.jpg",
    "type": "image",
    "caption": "The way you look at me makes me want to be a better man every single day",
    "date": "2026-08-15",
-   "chapter": "Buddhist wedding"
+   "chapter": "Buddhist wedding",
+   "w": 1800,
+   "h": 2400
   },
   {
    "file": "buddhist-wedding-04.jpg",
    "type": "image",
    "caption": "Our first mirror selfie as husband and wife, and already one of my favourite pictures of us",
    "date": "2026-08-15",
-   "chapter": "Buddhist wedding"
+   "chapter": "Buddhist wedding",
+   "w": 1512,
+   "h": 2016
   }
  ]
 }
