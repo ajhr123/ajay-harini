@@ -779,6 +779,42 @@
    "place": "Our engagement",
    "w": 960,
    "h": 1280
+  },
+  {
+   "file": "haldi-01.jpg",
+   "type": "image",
+   "caption": "Covered in haldi and still laughing, because you were laughing right beside me",
+   "date": "",
+   "sort": "2026-08-28",
+   "seq": 1,
+   "chapter": "Haldi",
+   "place": "Haldi ceremony",
+   "w": 1320,
+   "h": 1037
+  },
+  {
+   "file": "haldi-02.jpg",
+   "type": "image",
+   "caption": "Resting my head on you, surrounded by marigolds. I could have stayed there forever",
+   "date": "",
+   "sort": "2026-08-28",
+   "seq": 2,
+   "chapter": "Haldi",
+   "place": "Haldi ceremony",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "file": "haldi-03.jpg",
+   "type": "image",
+   "caption": "My bride, glowing in orange and gold. The most beautiful smile among a thousand flowers",
+   "date": "",
+   "sort": "2026-08-28",
+   "seq": 3,
+   "chapter": "Haldi",
+   "place": "Haldi ceremony",
+   "w": 1069,
+   "h": 1600
   }
  ]
 }
