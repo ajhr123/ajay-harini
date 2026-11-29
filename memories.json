@@ -860,6 +860,42 @@
    "chapter": "Hindu wedding",
    "w": 1280,
    "h": 853
+  },
+  {
+   "file": "after-marriage-01.jpg",
+   "type": "image",
+   "caption": "Husband and wife, and still stealing kisses like it's the first time",
+   "date": "",
+   "sort": "2026-09",
+   "seq": 1,
+   "chapter": "After marriage",
+   "place": "After the wedding",
+   "w": 714,
+   "h": 1600
+  },
+  {
+   "file": "after-marriage-02.jpg",
+   "type": "image",
+   "caption": "My arm around my wife. I'll never get tired of saying that",
+   "date": "",
+   "sort": "2026-09",
+   "seq": 2,
+   "chapter": "After marriage",
+   "place": "After the wedding",
+   "w": 572,
+   "h": 1281
+  },
+  {
+   "file": "after-marriage-03.jpg",
+   "type": "image",
+   "caption": "Married life looks a lot like this: laughing together, holding on tight",
+   "date": "",
+   "sort": "2026-09",
+   "seq": 3,
+   "chapter": "After marriage",
+   "place": "After the wedding",
+   "w": 714,
+   "h": 1600
   }
  ]
 }
