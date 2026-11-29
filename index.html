@@ -260,7 +260,7 @@ dialog#lb::backdrop{background:#0b0f0c}
   </div>
 </div></section>
 <section class="band story" id="story"><div class="wrap">
-  <div class="head rv"><div class="kick">Chapter by chapter</div><h2>Our story so far</h2><div class="orn" style="margin-top:18px" aria-hidden="true"><svg viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="1.1"><use href="#lotus"/></svg></div><p>From a friendship in 2019 to two weddings and a lifetime ahead.</p></div>
+  <div class="head rv"><div class="kick">Chapter by chapter</div><h2>Our story so far</h2><div class="orn" style="margin-top:18px" aria-hidden="true"><svg viewBox="0 0 64 32" fill="none" stroke="currentColor" stroke-width="1.1"><use href="#lotus"/></svg></div><p>From a friendship in 2018 to two weddings and a lifetime ahead.</p></div>
   <div class="reel" id="reel"></div>
 </div></section>
 
@@ -336,11 +336,12 @@ tick();setInterval(tick,1000);
 
 /* story */
 const STORY=[
- ['2019','We met','Through friends. You were my sister’s friend, and somehow you became my whole world.',null],
+ ['2018','We met','Through friends. You were my sister’s friend, and somehow you became my whole world.','journey-01.jpg'],
  ['25 Dec 2020','Us, officially','Then years of daily calls between Melbourne and Hyderabad. Distance never stood a chance.','journey-17.jpg'],
  ['Jan 2026','We chose forever','The day we decided to spend our lives together.',null],
  ['Aug 2026','Our pre-wedding shoot','Waves, rocks and endless laughter by the sea in Vizag.','vizag-05.jpg'],
- ['15 Aug 2026','Our Buddhist wedding','Malkajgiri, Hyderabad. Two happy faces and one new beginning.','buddhist-wedding-04.jpg'],
+ ['15 Aug 2026','Our engagement','Malkajgiri, Hyderabad. Garlands, family and the promise of forever.','engagement-01.jpg'],
+ ['22 Aug 2026','Our Buddhist wedding','Two happy faces and one new beginning.','buddhist-wedding-05.jpg'],
  ['30 Aug 2026','Our Hindu wedding','Hyderabad, under plumeria trees, surrounded by everyone we love.','wedding-04.jpg'],
  ['Next','Our first home','Together in Melbourne, and the family still to come.',null]];
 let fi=0;$('reel').innerHTML=STORY.map(([t,h,p,f])=>{
