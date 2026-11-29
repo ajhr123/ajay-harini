@@ -67,6 +67,12 @@ main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:cent
 .links{margin-top:22px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
 .links a,.links button{color:var(--gold2);font:400 14px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;cursor:pointer;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 @media(prefers-reduced-motion:reduce){.env *,.paper{transition:none!important;animation:none!important}}
+.gift{text-align:center}.gh{font:400 clamp(34px,7vw,48px)/1.1 "Cormorant Garamond",serif;color:#fff;margin:0}
+.gp{font:italic 400 20px/1.5 "Cormorant Garamond",serif;color:#d6ccb6;max-width:46ch;margin:12px auto 22px}
+.gimg{width:100%;border-radius:4px;border:1px solid #c9a25b55;box-shadow:0 30px 60px -30px #000c;display:block}
+.gvids{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.gvids figure{margin:0}.gvids video{width:100%;aspect-ratio:9/12;object-fit:cover;background:#000;border-radius:4px;border:1px solid #c9a25b55}
+.gvids figcaption{font:400 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);margin-top:8px}
+@media(max-width:520px){.gvids{grid-template-columns:1fr}.gvids video{aspect-ratio:auto;max-height:70svh;object-fit:contain}}
 </style>
 </head>
 <body>
@@ -104,6 +110,16 @@ main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:cent
   <div id="filmView">
     <div class="kick" style="margin-bottom:18px">Our story, for your 30th</div>
     <div class="film"><video id="vid" src="media/birthday.mp4?v=3" controls playsinline preload="metadata" poster="media/thumb/wedding-08.jpg"></video></div>
+    <div class="gift">
+      <div class="kick" style="margin:44px 0 10px">One more gift</div>
+      <h2 class="gh">Kindness, in your name</h2>
+      <p class="gp">For your 30th birthday, 30 rescued dogs and the elders at an old age home were fed a birthday meal in your name, through Thaagam Foundation.</p>
+      <img class="gimg" src="media/thumb/gift-thaagam.jpg" srcset="media/thumb/gift-thaagam.jpg 1000w, media/gift-thaagam.jpg 2400w" sizes="(max-width:700px) 92vw, 680px" alt="Thank-you collage from Thaagam Foundation: rescued dogs eating a birthday meal for Harini" loading="lazy">
+      <div class="gvids">
+        <figure><video src="media/gift-dogs.mp4" poster="media/thumb/gift-dogs.jpg" controls playsinline preload="none"></video><figcaption>30 wagging tails</figcaption></figure>
+        <figure><video src="media/gift-elders.mp4" poster="media/thumb/gift-elders.jpg" controls playsinline preload="none"></video><figcaption>Blessings from our elders</figcaption></figure>
+      </div>
+    </div>
     <div class="links"><button id="reread">Read the letter again</button><a href="./">Open our family album</a></div>
   </div>
 </main>
